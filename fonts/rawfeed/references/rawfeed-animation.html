@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RawFeed — Animação do logotipo</title>
+<style>
+body{margin:0;background:#f3f0eb;font-family:monospace}
+.rf4-stage{background:#f3f0eb;display:flex;align-items:center;justify-content:center;height:210px;overflow:hidden}
+.rf4{width:516px;height:326px;position:relative;zoom:.32;transition:width .65s cubic-bezier(.22,.8,.2,1);cursor:pointer;outline:none}
+.rf4 svg{position:absolute;bottom:0;overflow:visible;fill:#20201e;transition:left .65s cubic-bezier(.22,.8,.2,1),opacity .3s}
+.rf4 .r{left:0;width:253px;height:245px}
+.rf4 .f{left:195px;width:321px;height:325px}
+.rf4 .a{left:266px;width:230px;height:234px;opacity:0}
+.rf4 .w{left:484px;width:376px;height:235px;opacity:0}
+.rf4 .ee1{left:1089px;width:183px;height:169px;opacity:0}
+.rf4 .ee2{left:1284px;width:183px;height:169px;opacity:0}
+.rf4 .d{left:1479px;width:197px;height:250px;opacity:0}
+.rf4 .dot{position:absolute;width:55px;height:53px;bottom:34px;left:380px;background:#a64034;transition:left .65s cubic-bezier(.22,.8,.2,1),bottom .65s}
+.rf4:hover,.rf4:focus-within{width:1750px}
+.rf4:hover .f,.rf4:focus-within .f{left:837px}
+.rf4:hover .a,.rf4:hover .w,.rf4:hover .ee1,.rf4:hover .ee2,.rf4:hover .d,.rf4:focus-within .a,.rf4:focus-within .w,.rf4:focus-within .ee1,.rf4:focus-within .ee2,.rf4:focus-within .d{opacity:1;transition-delay:.12s}
+.rf4:hover .dot,.rf4:focus-within .dot{left:1695px;bottom:0}
+@media(max-width:600px){.rf4{zoom:.23}}
+@media(max-width:420px){.rf4{zoom:.17}}
+@media(prefers-reduced-motion:reduce){.rf4,.rf4 *{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="rf4-stage"><div class="rf4" tabindex="0" aria-label="RAWFeed">
+<svg class="r" viewBox="154 261 253 245"><path fill-rule="evenodd" d="M154 261H344L392 307V380L351 418L407 479V506H344L264 423H223V506H154ZM223 319V367H322V319Z"/></svg>
+<svg class="a" viewBox="420 272 230 234"><path fill-rule="evenodd" d="M420 330L474 272H595L650 330V506H583V437H486V506H420ZM486 331V381H583V331Z"/></svg>
+<svg class="w" viewBox="638 270 376 235"><path d="M638 272H708L754 402L802 272H851L900 405L950 271H986L1014 299L940 504H868L827 401L788 504H721Z"/></svg>
+<svg class="f" viewBox="992 180 321 325"><path d="M992 243L1055 180H1313V243H1088L1038 293ZM1024 367L1098 293H1249V357H1131L1094 391V505H1024Z"/></svg>
+<svg class="ee1" viewBox="1243 336 183 169"><path fill-rule="evenodd" d="M1243 380L1289 336H1386L1426 376V436H1302V456H1419V504H1279L1243 468ZM1302 380V404H1368V380Z"/></svg>
+<svg class="ee2" viewBox="1243 336 183 169"><path fill-rule="evenodd" d="M1243 380L1289 336H1386L1426 376V436H1302V456H1419V504H1279L1243 468ZM1302 380V404H1368V380Z"/></svg>
+<svg class="d" viewBox="1634 256 197 250"><path fill-rule="evenodd" d="M1763 256H1831V466L1790 505H1674L1634 466V377L1682 332H1763ZM1697 384V454H1767V384Z"/></svg>
+<span class="dot"></span>
+</div></div>
+<div style="text-align:center;padding:12px;font-size:12px;color:#888">Passe o mouse sobre o RF.</div>
+</body>
+</html>

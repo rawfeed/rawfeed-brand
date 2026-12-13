@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RawFeed Regular</title>
+<link rel="stylesheet" href="rawfeed.css">
+<link rel="stylesheet" href="specimen.css">
+</head>
+<body>
+<main>
+<h1>RawFeed Regular</h1>
+<p>William C. Canin · RawFeed</p>
+<section aria-labelledby="motion-title">
+<h2 id="motion-title">Monograma em movimento</h2>
+<button type="button" class="animation" aria-label="Expandir monograma RF para RAWFeed" aria-pressed="false">
+  <span class="layers" aria-hidden="true">
+    <span class="rf">RF</span>
+    <span class="r">R</span><span class="a">A</span><span class="w">W</span><span class="f">F</span><span class="e1">e</span><span class="e2">e</span><span class="d">d</span><span class="dot">.</span>
+  </span>
+</button>
+<p>Passe o mouse, use Tab ou toque para expandir.</p>
+</section>
+<section aria-labelledby="compare-title">
+<h2 id="compare-title">O logotipo em três versões</h2>
+<figure><div class="sample wordmark">RAWFeed<span class="red">.</span></div><figcaption>RawFeed Regular em WOFF2</figcaption></figure>
+<figure><img src="references/Wordmark-RAWFeed.png" width="2172" height="724" alt="Logotipo oficial RAWFeed com ponto vermelho"><figcaption>Wordmark oficial</figcaption></figure>
+<figure><iframe src="references/rawfeed-animation.html" title="Animação vetorial original"></iframe><figcaption>Vetores do HTML original. Passe o mouse para expandir.</figcaption></figure>
+</section>
+<section aria-labelledby="test-title">
+<h2 id="test-title">Experimente a fonte</h2>
+<label class="toggle"><input type="checkbox" id="ligature" checked> Ativar ligadura RF</label>
+<label for="text">Texto livre</label>
+<textarea class="sample" id="text" rows="3" spellcheck="false">RF. RAWFeed. Ação, pingüino, cœur, Straße, città.</textarea>
+<div class="sample examples">
+<p>ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789</p>
+<p>ÀÁÂÃÄÅ Æ Ç ÈÉÊË Ð Ñ Œ Ø Ü ß<br>àáâãäå æ ç èéêë ñ œ ø ü ł<br>Č Ď Ğ İ Ł Ő Ř Š Ť Ů Ű Ž</p>
+<p>.,:;!? @#&amp;% ( ) [ ] { } / \ | _<br>+ − × ÷ = &lt; &gt; ± £ € ¥ $ ¢</p>
+<p class="small">RawFeed · 18 px</p><p class="medium">RawFeed · 32 px</p><p class="large">RawFeed · 56 px</p>
+</div>
+</section>
+</main>
+<script src="specimen.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="372" height="282" viewBox="0 0 372 282"
+     role="img" aria-labelledby="title desc">
+  <title id="title">RAWFeed RF mark</title>
+  <desc id="desc">Geometric RF monogram in warm ivory with a coral square accent.</desc>
+
+  <g fill="#E2E0D7" fill-rule="evenodd">
+    <!-- Main RF monogram -->
+    <path d="
+      M24 90
+      H144
+      L175 120
+      V152
+      L217 113
+      H311
+      V152
+      H236
+      L212 174
+      V247
+      H147
+      L94 193
+      H67
+      V245
+      H24
+      Z
+
+      M67 126
+      V158
+      H132
+      V126
+      Z
+
+      M149 190
+      L168 173
+      V210
+      Z
+    "/>
+
+    <!-- Upper diagonal stroke of the F -->
+    <path d="
+      M154 81
+      L193 42
+      H356
+      V81
+      H212
+      L181 112
+      Z
+    "/>
+  </g>
+
+  <!-- Coral accent -->
+  <rect x="269" y="193" width="32" height="32" fill="#F2A99D"/>
+</svg>
