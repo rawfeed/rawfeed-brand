@@ -1,7 +1,82 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="154 180 1750 326" role="img" aria-labelledby="title desc">
-  <title id="title">RAWFeed wordmark</title>
-  <desc id="desc">Geometric black RAWFeed lettering with a muted red terminal cursor.</desc>
-  <path fill="#20201E" fill-rule="evenodd" d="M 1849,452 L 1849,503 L 1903,503 L 1903,452 Z M 1698,383 L 1767,384 L 1766,454 L 1698,454 L 1696,452 L 1696,385 Z M 1496,380 L 1562,379 L 1563,402 L 1497,403 Z M 1301,381 L 1303,379 L 1367,379 L 1368,402 L 1303,403 L 1301,401 Z M 1438,379 L 1438,466 L 1475,503 L 1613,503 L 1613,457 L 1498,457 L 1496,455 L 1497,435 L 1619,435 L 1619,376 L 1577,336 L 1484,336 Z M 1243,379 L 1243,466 L 1279,503 L 1418,503 L 1418,457 L 1303,457 L 1301,455 L 1301,437 L 1303,435 L 1425,435 L 1425,376 L 1385,336 L 1289,336 Z M 485,332 L 487,330 L 581,330 L 583,332 L 582,380 L 487,381 L 485,379 Z M 223,319 L 321,318 L 322,365 L 320,367 L 224,367 Z M 1248,293 L 1097,293 L 1024,366 L 1024,503 L 1093,503 L 1093,391 L 1130,356 L 1247,356 Z M 473,272 L 420,330 L 420,505 L 485,505 L 485,440 L 487,436 L 581,436 L 583,440 L 582,503 L 649,504 L 649,330 L 595,272 Z M 1013,299 L 986,271 L 950,271 L 902,403 L 900,404 L 851,273 L 802,272 L 754,402 L 707,272 L 639,272 L 654,318 L 721,503 L 788,503 L 819,418 L 827,401 L 844,439 L 868,503 L 939,503 Z M 154,261 L 154,505 L 222,505 L 222,432 L 224,422 L 264,422 L 344,505 L 406,505 L 406,479 L 350,418 L 391,380 L 391,307 L 343,261 Z M 1829,256 L 1763,256 L 1762,332 L 1682,332 L 1634,377 L 1634,466 L 1672,504 L 1789,504 L 1829,466 Z M 992,243 L 1038,292 L 1088,242 L 1312,242 L 1312,180 L 1054,180 Z"/>
-  <path fill="#B34C40" fill-rule="evenodd" d="M 1849,451 L 1849,503 L 1903,503 L 1903,451 Z"/>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="154 180 1750 326"
+   role="img"
+   aria-labelledby="title desc"
+   version="1.1"
+   id="svg2"
+   sodipodi:docname="rawfeed-wordmark.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <defs
+     id="defs2" />
+  <sodipodi:namedview
+     id="namedview2"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.5171981"
+     inkscape:cx="695.09149"
+     inkscape:cy="181.74854"
+     inkscape:window-width="1918"
+     inkscape:window-height="1052"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg2" />
+  <title
+     id="title">RAWFeed wordmark</title>
+  <desc
+     id="desc">Geometric black RAWFeed lettering with a muted red terminal cursor.</desc>
+  <g
+     inkscape:groupmode="layer"
+     id="layer1"
+     inkscape:label="background"
+     transform="translate(-81.206794,516.24319)">
+    <g
+       id="g2"
+       inkscape:label="bg">
+      <rect
+         style="fill:#1b1c1a;fill-opacity:1;stroke-width:10.6514"
+         id="rect2"
+         width="1750"
+         height="326"
+         x="235.20679"
+         y="-336.24319"
+         inkscape:label="background" />
+    </g>
+  </g>
+  <path
+     fill="#20201E"
+     fill-rule="evenodd"
+     d="m 1849,452 v 51 h 54 v -51 z m -151,-69 69,1 -1,70 h -68 l -2,-2 v -67 z m -202,-3 66,-1 1,23 -66,1 z m -195,1 2,-2 h 64 l 1,23 -65,1 -2,-2 z m 137,-2 v 87 l 37,37 h 138 v -46 h -115 l -2,-2 1,-20 h 122 v -59 l -42,-40 h -93 z m -195,0 v 87 l 36,37 h 139 v -46 h -115 l -2,-2 v -18 l 2,-2 h 122 v -59 l -40,-40 h -96 z m -758,-47 2,-2 h 94 l 2,2 -1,48 -95,1 -2,-2 z m -262,-13 98,-1 1,47 -2,2 h -96 z m 1025,-26 h -151 l -73,73 v 137 h 69 V 391 l 37,-35 h 117 z m -775,-21 -53,58 v 175 h 65 v -65 l 2,-4 h 94 l 2,4 -1,63 67,1 V 330 l -54,-58 z m 540,27 -27,-28 h -36 l -48,132 -2,1 -49,-131 -49,-1 -48,130 -47,-130 h -68 l 15,46 67,185 h 67 l 31,-85 8,-17 17,38 24,64 h 71 z M 154,261 v 244 h 68 v -73 l 2,-10 h 40 l 80,83 h 62 v -26 l -56,-61 41,-38 v -73 l -48,-46 z m 1675,-5 h -66 l -1,76 h -80 l -48,45 v 89 l 38,38 h 117 l 40,-38 z m -837,-13 46,49 50,-50 h 224 v -62 h -258 z"
+     id="path1"
+     style="display:inline;fill:#e2e0d7;fill-opacity:1"
+     inkscape:label="word" />
+  <path
+     fill="#b34c40"
+     fill-rule="evenodd"
+     d="m 1849,451 v 52 h 54 v -52 z"
+     id="path2"
+     style="display:inline"
+     inkscape:label="dot-red" />
+  <metadata
+     id="metadata2">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:title>RAWFeed wordmark</dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
 </svg>
